@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CloudMarket</title>
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="app-header">
+        <h1>CloudMarket</h1>
+        <p class="subtitle">Serverless Multimedia Marketplace</p>
+    </header>
+
+    <!-- ================= MAIN LAYOUT ================= -->
+    <main class="container">
+
+        <!-- ===== CREATE LISTING PANEL ===== -->
+        <section class="panel create-listing">
+            <h2>Create Listing</h2>
+
+            <form id="createListingForm">
+
+                <label>
+                    Title
+                    <input type="text" id="titleInput" placeholder="Listing title" />
+                </label>
+
+                <label>
+                    Type
+                    <select id="typeSelect">
+                        <option value="item">Item</option>
+                        <option value="photo">Photo</option>
+                    </select>
+                </label>
+
+                <label>
+                    Description
+                    <textarea id="descriptionInput" placeholder="Describe the item"></textarea>
+                </label>
+
+                <label>
+                    Price
+                    <input type="number" id="priceInput" placeholder="0.00" />
+                </label>
+
+                <label>
+                    Tags (comma separated)
+                    <input type="text" id="tagsInput" placeholder="camera, vintage, retro" />
+                </label>
+
+                <label>
+                    Media Upload
+                    <input type="file" id="mediaInput" accept="image/*" />
+                </label>
+
+                <button type="button" id="uploadMediaBtn">
+                    Upload Media
+                </button>
+
+                <button type="submit" id="createListingBtn">
+                    Create Listing
+                </button>
+
+            </form>
+        </section>
+
+        <!-- ===== LISTINGS DISPLAY ===== -->
+        <section class="panel listings">
+            <h2>Listings</h2>
+
+            <div id="listingsContainer">
+                <!-- Listing cards injected here -->
+            </div>
+        </section>
+
+        <!-- ===== SYSTEM FEEDBACK ===== -->
+        <section class="panel feedback">
+            <h2>System Messages</h2>
+            <div id="feedbackMessage">
+                <!-- Success / error messages appear here -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Scripts (empty for now) -->
+    <script src="app.js"></script>
+</body>
+</html>
